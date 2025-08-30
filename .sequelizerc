@@ -1,0 +1,13 @@
+/**
+* Sequelize configuration.
+*/
+ 
+require('dotenv').config();
+ 
+const path = require('path');
+ 
+module.exports = {
+  'config': path.resolve('server/db', 'sequelize-database.js'),
+  'models-path': path.resolve('server/db', 'models'),
+  'migrations-path': path.resolve('server/db', 'migrations')
+};
